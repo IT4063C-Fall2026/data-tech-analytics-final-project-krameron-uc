@@ -16,19 +16,19 @@ This topic is important because artists, producers, and people in the music indu
 
 | Category          | Score    |
 | ----------------- | -------- |
-| **Setup**         | ... / 10 |
-| **Execution**     | ... / 20 |
-| **Documentation** | ... / 10 |
-| **Presentation**  | ... / 30 |
-| **Total**         | ... / 70 |
+| **Setup**         | 10 / 10 |
+| **Execution**     | 9 / 20 |
+| **Documentation** | 9 / 10 |
+| **Presentation**  | 22 / 30 |
+| **Total**         | 50 / 70 |
 
 ### Reflection
 <!-- Edit the following section with your reflection -->
 
-#### What went well?
-#### What did not go well?
-#### What did you learn?
-#### What would you do differently next time?
+#### What went well? I think some of the graphs turned out well.
+#### What did not go well? Some scatterplots look horrible because there is so much data.
+#### What did you learn? How to make these graphs and charts from datasets from other sources.
+#### What would you do differently next time? Make everything look nicer.
 
 ---
 
