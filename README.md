@@ -1,7 +1,11 @@
 # Final-Project-Template
-<!-- Edit the title above with your project title -->
+What makes a song successful?
 
 ## Project Overview
+
+I want to investigate what factors are associated with the success of a song. Songs have different characteristics such as genre, tempo, danceability, energy, loudness, and duration. I want to analyze whether these characteristics are related to how successful a song becomes.
+
+This topic is important because artists, producers, and people in the music industry can benefit from understanding patterns associated with successful songs. This project will use data to investigate relationships between song characteristics and different measures of success.
 
 ## Self Assessment and Reflection
 
@@ -12,19 +16,19 @@
 
 | Category          | Score    |
 | ----------------- | -------- |
-| **Setup**         | ... / 10 |
-| **Execution**     | ... / 20 |
-| **Documentation** | ... / 10 |
-| **Presentation**  | ... / 30 |
-| **Total**         | ... / 70 |
+| **Setup**         | 10 / 10 |
+| **Execution**     | 9 / 20 |
+| **Documentation** | 9 / 10 |
+| **Presentation**  | 22 / 30 |
+| **Total**         | 50 / 70 |
 
 ### Reflection
 <!-- Edit the following section with your reflection -->
 
-#### What went well?
-#### What did not go well?
-#### What did you learn?
-#### What would you do differently next time?
+#### What went well? I think some of the graphs turned out well.
+#### What did not go well? Some scatterplots look horrible because there is so much data.
+#### What did you learn? How to make these graphs and charts from datasets from other sources.
+#### What would you do differently next time? Make everything look nicer.
 
 ---
 
